@@ -11,7 +11,7 @@ jobs:
         with: { gradle-version: '8.7' }
       - name: Unzip project
         run: |
-          unzip -o GameForge_fix.zip
+          unzip -o GameForge_v3.zip
           if [ -f game.zip ]; then
             mkdir -p app/src/main/assets/game
             unzip -o game.zip -d app/src/main/assets/game
